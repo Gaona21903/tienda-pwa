@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechStore - Inicio</title>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0d6efd">
+
+</head>
+<body>
+  <header>
+    <nav class="nav-container">
+      <a href="index.html" class="logo">TechStore</a>
+      <div class="nav-links">
+        <a href="index.html" class="active">Inicio</a>
+        <a href="catalogo.html">Catálogo</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="carrito.html">Carrito (<span id="cart-count">0</span>)</a>
+        <button id="theme-toggle" class="btn btn-outline">🌙 Oscuro</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Equipamiento Tech & Gaming</h1>
+      <p>Encuentra los mejores periféricos, monitores y audio para llevar tu setup al siguiente nivel.</p>
+      <a href="catalogo.html" class="btn">Explorar Catálogo Completo</a>
+    </section>
+
+    <h2>Productos Destacados</h2>
+    <div id="destacados-grid" class="grid"></div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 TechStore - Proyecto de Catálogo Web</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/inicio.js"></script>
+</body>
+</html>

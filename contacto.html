@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechStore - Contacto</title>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0d6efd">
+
+</head>
+<body>
+  <header>
+    <nav class="nav-container">
+      <a href="index.html" class="logo">TechStore</a>
+      <div class="nav-links">
+        <a href="index.html">Inicio</a>
+        <a href="catalogo.html">Catálogo</a>
+        <a href="contacto.html" class="active">Contacto</a>
+        <a href="carrito.html">Carrito (<span id="cart-count">0</span>)</a>
+        <button id="theme-toggle" class="btn btn-outline">🌙 Oscuro</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Contáctanos</h1>
+    <p style="margin-bottom: 1.5rem; color: var(--text-muted);">¿Tienes dudas sobre algún producto? Escríbenos.</p>
+
+    <form id="contact-form" novalidate style="max-width: 600px; background: var(--surface); padding: 1.5rem; border-radius: 12px; border: 1px solid var(--border);">
+      <div class="form-group">
+        <label for="nombre">Nombre completo</label>
+        <input type="text" id="nombre" required>
+        <div id="err-nombre" class="error-msg"></div>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Correo electrónico</label>
+        <input type="email" id="email" required>
+        <div id="err-email" class="error-msg"></div>
+      </div>
+
+      <div class="form-group">
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" rows="4" required></textarea>
+        <div id="err-mensaje" class="error-msg"></div>
+      </div>
+
+      <button type="submit" class="btn">Enviar mensaje</button>
+      <div id="form-feedback"></div>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 TechStore - Proyecto de Catálogo Web</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/contacto.js"></script>
+</body>
+</html>
